@@ -1,0 +1,4 @@
+
+# No third-party Python packages required.
+# Uses Python standard library only.
+# Recommended Python version: 3.14.11
