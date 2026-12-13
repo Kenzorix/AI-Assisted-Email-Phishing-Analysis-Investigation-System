@@ -1,0 +1,20 @@
+
+# Original emails, generated evidence and reports
+*.eml
+*.evidence.json
+*.ai_analysis.txt
+*.comprehensive_analysis.txt
+
+# Allow sanitised demonstration evidence
+!sample-data/sample.evidence.json
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# OS and editor files
+Thumbs.db
+.DS_Store
+.vscode/
