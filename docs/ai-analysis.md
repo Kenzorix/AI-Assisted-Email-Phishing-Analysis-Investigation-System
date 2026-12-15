@@ -62,7 +62,22 @@ The Python-to-LM Studio integration has been executed successfully, and Qwen has
 
 Further testing and validation are required to evaluate analytical accuracy across different legitimate and phishing email samples.
 
-## 8. Conclusion
+## 8. Sample Investigation Output
+
+The system successfully processed the extracted email evidence and generated an AI-assisted phishing investigation report using the locally hosted Qwen model.
+
+The generated report includes:
+
+- Email threat assessment.
+- Key findings and suspicious indicators.
+- Evidence-based observations.
+- Potential security concerns.
+- Recommended SOC response actions.
+
+The generated output is saved locally as a text report for analyst review.
+
+AI-generated findings remain subject to manual verification against the original email evidence.
+## 9. Conclusion
 
 The AI analysis component adds an intelligent analysis layer to the email investigation workflow.
 
