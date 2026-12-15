@@ -179,7 +179,22 @@ Other limitations include:
 - Splunk integration.
 - SOAR automation.
 
-## 11. Conclusion
+## 11. investigation screenshots
+ 
+## 11. Investigation Screenshots
+
+### VirusTotal Analysis
+![VirusTotal Analysis](screenshots/virustotal_ip%20analysis.png)
+
+### CheckPhish Analysis
+![CheckPhish Analysis](screenshots/checkfish%20url%20report.png)
+
+### CyberChef URL Analysis
+![CyberChef Analysis](screenshots/cyberchef-url-analysis.png)
+
+
+
+## 12. Conclusion
 
 This project demonstrates how Python automation and locally hosted AI can be combined to support email phishing investigations.
 
