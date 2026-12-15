@@ -179,9 +179,17 @@ Other limitations include:
 - Splunk integration.
 - SOAR automation.
 
-## 11. investigation screenshots
  
 ## 11. Investigation Screenshots
+
+### Original Email Evidence
+![Original Suspicious Email](screenshots/01-original-suspicious-email.png)
+
+### Raw Email Headers
+![Raw Email Headers](screenshots/02-raw-email-headers.png)
+
+### Extracted Email Evidence
+![Email Evidence JSON](screenshots/03-email-evidence-json.png)
 
 ### VirusTotal Analysis
 ![VirusTotal Analysis](screenshots/virustotal_ip%20analysis.png)
@@ -192,6 +200,17 @@ Other limitations include:
 ### CyberChef URL Analysis
 ![CyberChef Analysis](screenshots/cyberchef-url-analysis.png)
 
+### LM Studio Local API Server
+![LM Studio API Server](screenshots/lm-studio-local-api-server.png)
+
+### Qwen Model Interface
+![Qwen Model Interface](screenshots/lm-studio-qwen-model-interface.png)
+
+### AI Analysis Execution
+![AI Analysis Execution](screenshots/ai_analysis_execution.png)
+
+### AI Analysis Execution - Additional Evidence
+![AI Analysis Execution](screenshots/ai-analysis-execution-v2.png)
 
 
 ## 12. Conclusion
