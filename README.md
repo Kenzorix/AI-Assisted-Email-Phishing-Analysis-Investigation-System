@@ -207,7 +207,7 @@ Other limitations include:
 ![Qwen Model Interface](screenshots/lm-studio-qwen-model-interface.png)
 
 ### AI Analysis Execution
-![AI Analysis Execution](./screenshots/ai_analysis_execution.png)
+![AI Analysis Execution](./screenshots/ai%20analysis_execution.png)
 
 ### AI Analysis Execution - Additional Evidence
 ![AI Analysis Execution](screenshots/ai-analysis-execution-v2.png)
