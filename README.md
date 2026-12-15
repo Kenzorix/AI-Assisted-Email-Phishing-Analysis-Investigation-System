@@ -131,6 +131,25 @@ This separation makes the investigation workflow easier to inspect and validate.
 
 AI-generated conclusions should always be compared against the original email evidence.
 
+### Manual Investigation
+
+In addition to automated evidence extraction and AI-assisted analysis, the investigation included manual examination of the suspicious email using external security analysis tools.
+
+The manual investigaadis was performed to provide additional context and independently examine indicators identified during the investigation.
+
+The results of external tools were treated as supporting intelligence rather than definitive proof of malicious activity.
+
+### Manual and AI-Assisted Investigation
+
+The project combines three investigation approaches:
+
+1. **Manual analysis:** Direct examination of email evidence and external security intelligence.
+2. **Automated extraction:** Python-based parsing and structured evidence generation.
+3. **AI-assisted analysis:** Local Qwen model interpretation of extracted evidence.
+
+The combination supports a human-led investigation workflow in which AI assists rather than replaces the analyst.
+
+
 ## 9. Testing Observations and Limitations
 
 During testing, the Qwen 4B model occasionally produced unsupported claims, including incorrect interpretations of domain formats and email authentication results.
