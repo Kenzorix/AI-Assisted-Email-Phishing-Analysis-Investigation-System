@@ -139,16 +139,20 @@ The manual investigation was performed to provide additional context and indepen
 
 The results of external tools were treated as supporting intelligence rather than definitive proof of malicious activity.
 
-### Manual and AI-Assisted Investigation
+### Manual Investigation
 
-The project combines three investigation approaches:
+In addition to automated evidence extraction and AI-assisted analysis, I conducted a manual investigation of the suspicious email using external security analysis tools.
 
-1. **Manual analysis:** Direct examination of email evidence and external security intelligence.
-2. **Automated extraction:** Python-based parsing and structured evidence generation.
-3. **AI-assisted analysis:** Local Qwen model interpretation of extracted evidence.
+The manual investigation involved:
+- **Email Header Analysis:** Examined the raw email headers, sender information, routing details and available email authentication results.
+- **VirusTotal:** Checked the identified IP address against available threat-intelligence data to review its reputation and detection results.
+- **CheckPhish:** Submitted the suspicious URL for phishing analysis.
+- **CyberChef:** Used URL Decode and Defang URL operations to examine and safely represent URL indicators.
+- **AbuseIPDB:** Attempted an IP reputation check to gather additional threat-intelligence information. The check could not be completed successfully.
 
-The combination supports a human-led investigation workflow in which AI assists rather than replaces the analyst.
+The findings from these tools provided additional context for the investigation. Their results were treated as supporting intelligence rather than definitive proof of malicious activity.
 
+The manual findings were considered alongside the Python-extracted evidence and AI-generated analysis as part of a **human-led investigation workflow, in which AI assists rather than replaces the analyst**. The analyst remains responsible for validating findings, interpreting evidence and making the final security assessment.
 
 ## 9. Testing Observations and Limitations
 
