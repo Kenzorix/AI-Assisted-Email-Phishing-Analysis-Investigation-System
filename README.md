@@ -135,7 +135,7 @@ AI-generated conclusions should always be compared against the original email ev
 
 In addition to automated evidence extraction and AI-assisted analysis, the investigation included manual examination of the suspicious email using external security analysis tools.
 
-The manual investigaadis was performed to provide additional context and independently examine indicators identified during the investigation.
+The manual investigation was performed to provide additional context and independently examine indicators identified during the investigation.
 
 The results of external tools were treated as supporting intelligence rather than definitive proof of malicious activity.
 
