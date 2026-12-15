@@ -23,14 +23,16 @@ The objective is to demonstrate how Python automation and locally hosted AI can 
 
 ## 3. Technologies Used
 
-| Technology | Purpose |
+| **Technology** | **Purpose** |
 |---|---|
 | Python | Email parsing and automation |
 | LM Studio | Local AI model hosting |
 | Qwen3 4B 2507 | AI-assisted analysis |
 | JSON | Evidence storage |
 | HTTP API | Python-to-model communication |
-| Windows | Development environment |
+| Windows 11 | Main development environment |
+| VirtualBox | Virtualization and virtual machine management |
+| Ubuntu Linux | Linux virtual machine environment for cybersecurity lab activities |
 
 ## 4. System Workflow
 
